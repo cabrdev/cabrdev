@@ -8,6 +8,9 @@ RecetaPro helps bakeries scale recipes and estimate ingredient costs. The app ru
 
 [Watch the recipe scaling demo](https://www.linkedin.com/feed/update/urn:li:activity:7535490582937387009/) · [Watch recipe import in action](https://www.linkedin.com/feed/update/urn:li:activity:7535490695344586752/)
 
+- [Baker’s percentages](https://www.linkedin.com/feed/update/urn:li:activity:7535509631352258560/): double the flour and water while keeping hydration at 60%.
+- [Recipe to PDF](https://www.linkedin.com/feed/update/urn:li:activity:7535509402766950400/): export ingredients, prep instructions, and the known subtotal without treating a missing price as zero.
+
 ### Code samples
 
 - **[RecetaPro Recipe Scaling](https://github.com/cabrdev/recetapro-recipe-scaling)** · A standalone Flutter sample. Scale a fictional recipe, then inspect the math and tests behind the per-serving cost.
