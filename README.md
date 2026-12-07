@@ -1,0 +1,13 @@
+# César Báez
+
+I build mobile apps for real business workflows. I work with **Flutter and Dart**, and with **Kotlin and Java** for native Android.
+
+### Featured project: RecetaPro
+
+RecetaPro helps bakeries scale recipes and estimate ingredient costs. The app runs offline with SQLite and offers optional Firebase sync. In the demo, a Dominican mangú recipe goes from 4 to 8 servings without changing the cost per serving.
+
+[Watch the recipe scaling demo](https://www.linkedin.com/feed/update/urn:li:activity:7535490582937387009/) · [Watch recipe import in action](https://www.linkedin.com/feed/update/urn:li:activity:7535490695344586752/)
+
+### Elsewhere
+
+[Portfolio](https://cabr.dev/) · [LinkedIn](https://www.linkedin.com/in/c%C3%A9sar-b%C3%A1ez-06b215305/)
